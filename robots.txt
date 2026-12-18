@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# TODO domain live honay par: Sitemap: https://YOUR-DOMAIN.example/sitemap.xml
