@@ -1,3 +1,16 @@
 User-agent: *
 Allow: /
-# TODO domain live honay par: Sitemap: https://YOUR-DOMAIN.example/sitemap.xml
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://sajid-portfolio-omega.vercel.app/sitemap.xml

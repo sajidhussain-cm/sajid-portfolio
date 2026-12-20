@@ -1,3 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- TODO: YOUR-DOMAIN.example ko asal domain se badlein -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://YOUR-DOMAIN.example/</loc></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://sajid-portfolio-omega.vercel.app/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>

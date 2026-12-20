@@ -1,0 +1,27 @@
+# Sajid Hussain — Freelance Web Developer & QA Tester
+
+> Sajid Hussain is a freelance web developer and QA tester in Lahore, Pakistan, and an ADP Computer Science student at Lahore Leads University. He builds business websites, e-commerce stores, WhatsApp automation and AI product videos, and provides QA testing and Advanced SEO + GEO.
+
+## Services
+
+- Websites & Stores: simple business website Rs 25,000 (one-time), business website Rs 45,000, e-commerce store Rs 85,000. Every website gets its own admin panel with A-to-Z control.
+- Automation & Video: WhatsApp chatbot Rs 20,000, AI product ad video Rs 8,000, social media content from Rs 3,000/month.
+- QA & Advanced SEO: manual QA testing, security checks (only on sites the owner authorizes), Advanced SEO + GEO, Search Console setup. Ongoing SEO + GEO is Rs 20,000/month.
+
+Final price is confirmed on WhatsApp before any work starts. No hidden charges, and no guaranteed rankings or sales.
+
+## Live projects
+
+- [4B Traders](https://www.4btraders.com/): ladies khussa wholesale store with 26 products, admin panel and secure server-side order pricing.
+- [SoftBazaar](https://softbazaar.vercel.app/): PC and Android software directory with 687 titles and official download links.
+- [MyPDF Tools](https://mypdf-tools.vercel.app/): 33 free online PDF tools that run in the browser.
+- Nova AI: WhatsApp assistant answering client questions with a services menu and prices in the client's own language.
+
+## Contact
+
+- Portfolio: https://sajid-portfolio-omega.vercel.app/
+- WhatsApp: https://wa.me/923326823688
+- Email: sajidhussaing25@gmail.com
+- LinkedIn: https://www.linkedin.com/in/sajid-hussain-4a61b4249/
+- Fiverr: https://www.fiverr.com/sajidhussain520
+- CV: https://sajid-portfolio-omega.vercel.app/assets/Sajid-Hussain-CV.pdf
