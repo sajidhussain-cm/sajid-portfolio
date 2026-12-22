@@ -15,6 +15,7 @@ Final price is confirmed on WhatsApp before any work starts. No hidden charges, 
 - [4B Traders](https://www.4btraders.com/): ladies khussa wholesale store with 26 products, admin panel and secure server-side order pricing.
 - [SoftBazaar](https://softbazaar.vercel.app/): PC and Android software directory with 687 titles and official download links.
 - [MyPDF Tools](https://mypdf-tools.vercel.app/): 33 free online PDF tools that run in the browser.
+- [Gulabo](https://gulabo-store.vercel.app/): Pakistan online store for outfits, jewellery, bags, makeup and seasonal collections, with Cash on Delivery nationwide, cart, wishlist and order tracking.
 - Nova AI: WhatsApp assistant answering client questions with a services menu and prices in the client's own language.
 
 ## Contact
