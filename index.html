@@ -5,8 +5,8 @@
 <meta property="og:url" content="https://sajid-portfolio-omega.vercel.app/">
 
 <meta name="description" content="Sajid Hussain, freelance web developer and QA tester in Lahore, Pakistan. Business websites, e-commerce stores, WhatsApp automation, QA testing and SEO + GEO.">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261222"><link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png?v=20261222"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=20261222"><link rel="shortcut icon" href="favicon.ico?v=20261222">
-<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=20261222">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=20261222c"><link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png?v=20261222c"><link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=20261222c"><link rel="shortcut icon" href="favicon.ico?v=20261222c">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=20261222c">
 <meta property="og:title" content="Sajid Hussain | Freelance Web Developer & QA Tester">
 <meta property="og:description" content="Business websites, e-commerce stores, WhatsApp automation, AI product videos, QA testing and Advanced SEO + GEO from Lahore, Pakistan.">
 <meta property="og:type" content="website">
@@ -47,6 +47,9 @@ a{color:inherit}
 .hero-photo{position:absolute;left:57%;bottom:0;transform:translateX(-50%);height:100%;width:auto;max-width:96vw;object-fit:contain;z-index:1}
 nav{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:24px clamp(20px,3.2vw,48px);color:#fff;font-size:16.5px;font-weight:450;z-index:5}
 nav .links{display:flex;gap:clamp(14px,2.4vw,36px);align-items:center}
+.brand{display:inline-flex;align-items:center;gap:11px}
+.brand-logo{height:40px;width:auto;display:block}
+@media(max-width:640px){.brand-logo{height:32px}.brand{gap:8px}}
 nav a{color:#fff;text-decoration:none;position:relative}
 nav .links a:not(.hire):after{content:'';position:absolute;left:50%;bottom:-6px;width:5px;height:5px;border-radius:50%;background:#fff;transform:translateX(-50%) scale(0);transition:transform .35s cubic-bezier(.65,0,.35,1)}
 nav .links a:not(.hire):hover:after{transform:translateX(-50%) scale(1)}
@@ -334,7 +337,7 @@ footer a{display:inline-flex;align-items:center;padding:6px 2px}
 
 <header class="hero">
 <img class="hero-photo" alt="Sajid Hussain, freelance web developer and QA tester" src="assets/hero-photo.webp" fetchpriority="high" decoding="async">
-<nav aria-label="Primary"><span class="brand">© <span class="brand-long">Code by </span>Sajid</span><div class="nav-right"><div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#roadmap">Roadmap</a><a class="hire" href="https://wa.me/923326823688?text=Assalam-o-Alaikum%20Sajid%2C%20I%20want%20to%20hire%20you" target="_blank" rel="noopener">Hire Me</a></div><div class="controls" role="group" aria-label="Sound">
+<nav aria-label="Primary"><span class="brand"><img class="brand-logo" src="assets/hero-logo.png" alt="" aria-hidden="true" width="551" height="640">© <span class="brand-long">Code by </span>Sajid</span><div class="nav-right"><div class="links"><a href="#work">Work</a><a href="#services">Services</a><a href="#roadmap">Roadmap</a><a class="hire" href="https://wa.me/923326823688?text=Assalam-o-Alaikum%20Sajid%2C%20I%20want%20to%20hire%20you" target="_blank" rel="noopener">Hire Me</a></div><div class="controls" role="group" aria-label="Sound">
 <button class="ctl" id="soundBtn" type="button" aria-pressed="false" aria-label="Turn sound on" title="Sound: off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z"/><path class="snd-on" d="M15.5 9.2a4 4 0 0 1 0 5.6M18 6.8a7.4 7.4 0 0 1 0 10.4"/><path class="snd-off" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/></svg></button>
 </div></div></nav>
 <div class="loc"><span>Located<br>in Pakistan</span><span class="globe"><svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="3"><circle cx="50" cy="50" r="42"/><ellipse cx="50" cy="50" rx="20" ry="42"/><path d="M8 50h84M14 28h72M14 72h72"/></svg></span></div>
