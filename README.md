@@ -44,6 +44,6 @@ The portfolio is static and needs no database today. If a contact form, admin pa
 ## Contact
 
 - WhatsApp: 0332-6823688
-- Email: sajidhussaing25@gmail.com
+- Email: sajidhussaingg25@gmail.com
 - LinkedIn: https://www.linkedin.com/in/sajid-hussain-4a61b4249
 - Fiverr: https://www.fiverr.com/sajidhussain520
